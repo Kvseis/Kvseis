@@ -81,15 +81,6 @@ Creating fast, responsive, and polished web experiences with attention to usabil
 </tr>
 </table>
 
-## Featured Project
-
-### [CareerCompass](https://github.com/Kvseis/CareerCompass)
-
-An Azerbaijani-first Discord bot that helps students explore career paths. It combines an interactive assessment with a curated career catalog and can suggest career paths even when Gemini is unavailable.
-
-[![Local demo guide](https://img.shields.io/badge/Local%20demo%20guide-0D1117?style=flat-square&logo=python&logoColor=00C968)](https://github.com/Kvseis/CareerCompass/blob/main/docs/DEMO.md)
-[![CareerCompass tests](https://github.com/Kvseis/CareerCompass/actions/workflows/tests.yml/badge.svg)](https://github.com/Kvseis/CareerCompass/actions/workflows/tests.yml)
-
 ## `03` Technology Stack
 
 <div align="center">
